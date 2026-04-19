@@ -42,3 +42,5 @@
 ### 🔧 Hardware Talablari
 - **Administrator huquqlari** (majburiy)
 - **Wi-Fi Adapter** (Deauth rejimi uchun, monitor mode qo'llab-quvvatlashi kerak)
+
+![ARP](image.png)
